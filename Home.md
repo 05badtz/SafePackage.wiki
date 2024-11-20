@@ -5,10 +5,8 @@
 **1. Registrar encomiendas**
    - El usuario podrá registrar encomiendas mediante un formulario donde se entregarán detalles como: Nombre destinatario, departamento, tipo de paquete, fecha y hora de ingreso, empresa de transporte y comentario. Estos datos luego serán almacenados en una base de datos local.
 
-**2. Ver listado de encomiendas**
+**2. Ver listado y detalles de encomiendas**
  - El usuario podrá visualizar todas las encomiendas almacenadas en la aplicación.
-
-**3. Ver detalles de una encomienda**
  - El usuario podrá ver los detalles completos de una encomienda al dar click sobre ella.
 
 **4. Actualizar estado de entrega de la encomienda**
